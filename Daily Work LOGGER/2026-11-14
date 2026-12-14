@@ -1,0 +1,10 @@
+Uploaded to Dropbox that Kevin said: 
+
+scp -r mmehmood@minervagpvm02.fnal.gov:/exp//minerva/app/users/drut1186/cmtuser/Minerva_v22r1p1_CCQENu/Ana/CCQENuIMD/ana/study/pubv18_FixBkgBug/Combined/PubResult_v18_Combined.root .
+scp -r mmehmood@minervagpvm02.fnal.gov:/exp/minerva/data/users/lzazueta/AntiNuE/electronEnergySpectrum/electronE_bkgsub_FullSetFinalv2_nobinnorm.root .
+scp -r mmehmood@minervagpvm02.fnal.gov:/exp/minerva/data/users/lzazueta/AntiNuE/DeepikaMc_LauraData_Mnv.root .
+
+scp -r mmehmood@minervagpvm02.fnal.gov:/exp//minerva/data/users/lzazueta/NuE_stiched_histv2_imd.root .
+
+command to get the meta tree:
+rootcp /pnfs/minerva/persistent/ArchiveRecover/nu_e_signal/Unpacked/signal_mc/SIM_minerva_00110000_Subruns_0005_EMShower_Ana_Tuple_v21r1p1.root:Meta file_Meta_SIM_minerva_00110000_Subruns_0005.root
